@@ -1,0 +1,68 @@
+.trainers-section{
+  padding:120px 8%;
+}
+
+.trainers-top{
+  text-align:center;
+}
+
+.trainers-top h1{
+  font-size:clamp(2.5rem,6vw,5rem);
+  margin-top:20px;
+}
+
+.trainer-grid{
+  margin-top:70px;
+
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+
+  gap:30px;
+}
+
+.trainer-card{
+  background:white;
+
+  border-radius:30px;
+  overflow:hidden;
+
+  box-shadow:0 10px 25px rgba(0,0,0,0.05);
+}
+
+.trainer-card img{
+  height:450px;
+  object-fit:cover;
+}
+
+.trainer-content{
+  padding:30px;
+  text-align:center;
+}
+
+.trainer-content h2{
+  margin-bottom:10px;
+}
+
+.trainer-content p{
+  color:#16a34a;
+}
+
+@media(max-width:992px){
+
+  .trainer-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+}
+
+@media(max-width:768px){
+
+  .trainers-section{
+    padding:80px 6%;
+  }
+
+  .trainer-grid{
+    grid-template-columns:1fr;
+  }
+
+}
